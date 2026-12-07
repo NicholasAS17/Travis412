@@ -29,4 +29,10 @@ public class SimpleCalculatorTest {
 		SimpleCalculator calc = new SimpleCalculator();
 		assertEquals(3, calc.divide(6, 2));
 	}
+
+	@Test(expected = IllegalArgumentException.class)
+	public void testDivideByZeroThrowsException() {
+		SimpleCalculator calc = new SimpleCalculator();
+		calc.divide(5, 0);
+	}
 }
